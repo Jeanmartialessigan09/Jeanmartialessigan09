@@ -52,8 +52,8 @@ Un ERP modulaire en Django pour les PME : stock avec alertes, devis transformés
 #### 👥 [Gestion de clients](https://github.com/Jeanmartialessigan09/gestion-clients-django)
 Un petit CRM en Django : fiches clients avec code unique, statut (actif, prospect, inactif), source d'acquisition et tableau de bord réservé aux utilisateurs connectés.
 
-#### 🏫 Emploi du temps scolaire *(en préparation)*
-Un outil pour les établissements : l'école saisit son emploi du temps, et l'inspecteur voit **tout de suite où se trouve un enseignant ou une classe**. Pensé pour les écoles complexes (nombreuses filières, BTS, enseignants dans plusieurs établissements).
+#### 🏫 [Horaria](https://github.com/Jeanmartialessigan09/horaria) : emplois du temps scolaires
+Chaque établissement saisit son emploi du temps, et l'inspection voit **tout de suite où se trouve un enseignant ou une classe**. Enseignants partagés entre plusieurs établissements (BTS), séances refusées en cas de conflit (même enseignant ailleurs, classe ou salle occupée), appel du jour et suivi des heures réellement faites, 56 tests automatisés.
 
 #### 🎮 À côté : [mini-jeux en JavaScript](https://github.com/Jeanmartialessigan09/mini-jeux-js) · [▶ jouer en ligne](https://jeanmartialessigan09.github.io/mini-jeux-js/)
 Faits pour le plaisir, en JavaScript pur : une arène contre un robot qui calcule ses coups (algorithme minimax), Pierre-Papier-Ciseaux et un Morpion 6×6.
