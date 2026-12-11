@@ -47,7 +47,7 @@ Un **SaaS** qui loue de petites boutiques en ligne aux vendeurs et vendeuses des
 - **Plus de 1 400 tests automatiques**, tout construit avec ma méthode « équipe d'agents IA »
 
 #### 🧾 [Modulix ERP](https://github.com/Jeanmartialessigan09/modulix-erp)
-Un logiciel de gestion d'entreprise (ERP) en Django : base modulaire et interface d'administration.
+Un ERP modulaire en Django pour les PME : stock avec alertes, devis transformés en factures imprimables (PDF), comptabilité simple, modules activables et rôles (administrateur, gestionnaire, lecture seule). Opérations de stock et de facturation verrouillées et atomiques, 42 tests automatisés.
 
 #### 👥 [Gestion de clients](https://github.com/Jeanmartialessigan09/gestion-clients-django)
 Un petit CRM en Django : fiches clients avec code unique, statut (actif, prospect, inactif), source d'acquisition et tableau de bord réservé aux utilisateurs connectés.
