@@ -49,11 +49,14 @@ Un **SaaS** qui loue de petites boutiques en ligne aux vendeurs et vendeuses des
 #### 🧾 [Modulix ERP](https://github.com/Jeanmartialessigan09/modulix-erp)
 Un logiciel de gestion d'entreprise (ERP) en Django : base modulaire et interface d'administration.
 
+#### 👥 [Gestion de clients](https://github.com/Jeanmartialessigan09/gestion-clients-django)
+Un petit CRM en Django : fiches clients avec code unique, statut (actif, prospect, inactif), source d'acquisition et tableau de bord réservé aux utilisateurs connectés.
+
 #### 🏫 Emploi du temps scolaire *(en préparation)*
 Un outil pour les établissements : l'école saisit son emploi du temps, et l'inspecteur voit **tout de suite où se trouve un enseignant ou une classe**. Pensé pour les écoles complexes (nombreuses filières, BTS, enseignants dans plusieurs établissements).
 
-#### 🎮 Mini-jeux en JavaScript
-Puissance 4 contre un robot, Pierre-Papier-Ciseaux, Morpion 6×6 : HTML, CSS et JavaScript pur.
+#### 🎮 À côté : [mini-jeux en JavaScript](https://github.com/Jeanmartialessigan09/mini-jeux-js) · [▶ jouer en ligne](https://jeanmartialessigan09.github.io/mini-jeux-js/)
+Faits pour le plaisir, en JavaScript pur : une arène contre un robot qui calcule ses coups (algorithme minimax), Pierre-Papier-Ciseaux et un Morpion 6×6.
 
 ### 📫 Me contacter
 
