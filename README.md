@@ -62,4 +62,4 @@ Faits pour le plaisir, en JavaScript pur : une arène contre un robot qui calcul
 
 Ouvert aux échanges, aux stages et aux collaborations. Tu peux aussi **relire mon code** : ouvre une *issue* ou propose une *pull request*, je réponds.
 
-<!-- LinkedIn : lien à ajouter -->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Jean_Martial_ESSIGAN-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jean-martial-essigan-aa6aa0390/)
