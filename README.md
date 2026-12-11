@@ -1,5 +1,5 @@
 <h1 align="center">Jean Martial ESSIGAN</h1>
-<h3 align="center">Développeur d'applications web · je construis avec l'IA, pas contre elle</h3>
+<h3 align="center">Développeur web Django · Développement assisté par l'IA</h3>
 
 <p align="center">
   Étudiant en IDA (Ingénieur Développeur d'Applications) · Côte d'Ivoire 🇨🇮
@@ -7,13 +7,13 @@
 
 ---
 
-### 👋 Qui je suis
+### 👋 À propos
 
-Je crée des **applications web complètes avec Django**, en travaillant chaque jour avec **Claude (IA d'Anthropic)** comme partenaire de développement.
+**Développeur web Django, spécialisé dans le développement assisté par l'IA.**
 
-Ma conviction : l'IA ne remplace pas le développeur, elle **multiplie** celui qui sait s'en servir. Je ne cherche pas à concurrencer l'IA, mais à la maîtriser pour livrer plus vite, avec plus de qualité et plus de sécurité.
+J'intègre l'intelligence artificielle (Claude, d'Anthropic) à chaque étape d'un projet : conception, écriture du code, tests automatisés, relecture et contrôle de sécurité. Cette méthode me permet de livrer des applications complètes plus rapidement, sans rien céder sur la qualité ni sur la sécurité.
 
-Concrètement, je pilote une petite **équipe d'agents IA**, chacun avec un rôle précis :
+Ma méthode s'appuie sur une **équipe d'agents IA**, chacun chargé d'une étape précise :
 
 | Rôle | Ce qu'il fait |
 |---|---|
@@ -23,7 +23,7 @@ Concrètement, je pilote une petite **équipe d'agents IA**, chacun avec un rôl
 | 🔍 Relecteur | relit le code de façon indépendante et cherche les erreurs |
 | 🛡️ Sécurité (DevSecOps) | contrôle les failles avant chaque fusion |
 
-Moi, je garde le rôle le plus important : **je décide**. Le produit, les règles métier, ce qui part en ligne et ce qui n'y part pas.
+Je conserve la maîtrise du projet : je définis le produit et les règles métier, je valide chaque étape et je décide de ce qui est mis en production.
 
 ### 🧰 Ce que j'utilise
 
