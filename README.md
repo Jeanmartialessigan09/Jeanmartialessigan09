@@ -27,15 +27,19 @@ Je conserve la maîtrise du projet : je définis le produit et les règles méti
 
 ### 🧰 Ce que j'utilise
 
-![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?logo=django&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white)
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,html,css,js,sqlite,postgres,git,github,vscode&perline=10" alt="Python, Django, HTML, CSS, JavaScript, SQLite, PostgreSQL, Git, GitHub, VS Code" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude_Code-D97757?logo=anthropic&logoColor=white" alt="Claude Code" />
+</p>
+
+### 📊 Mon activité
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jeanmartialessigan09&layout=compact&hide_border=true&langs_count=6&title_color=0F766E" alt="Langages les plus utilisés" />
+  <img height="170" src="https://streak-stats.demolab.com/?user=Jeanmartialessigan09&hide_border=true&ring=0F766E&fire=D97757&currStreakLabel=0F766E" alt="Série de jours d'activité sur GitHub" />
+</p>
 
 ### 🚀 Projets
 
@@ -53,7 +57,7 @@ Un ERP modulaire en Django pour les PME : stock avec alertes, devis transformés
 Un petit CRM en Django : fiches clients avec code unique, statut (actif, prospect, inactif), source d'acquisition et tableau de bord réservé aux utilisateurs connectés.
 
 #### 🏫 [Horaria](https://github.com/Jeanmartialessigan09/horaria) : emplois du temps scolaires
-Chaque établissement saisit son emploi du temps, et l'inspection voit **tout de suite où se trouve un enseignant ou une classe**. Enseignants partagés entre plusieurs établissements (BTS), séances refusées en cas de conflit (même enseignant ailleurs, classe ou salle occupée), appel du jour et suivi des heures réellement faites, 56 tests automatisés.
+Chaque établissement saisit son emploi du temps, et l'inspection voit **tout de suite où se trouve un enseignant ou une classe**. Enseignants partagés entre plusieurs établissements (BTS), séances refusées en cas de conflit (même enseignant ailleurs, classe ou salle occupée), appel du jour et suivi des heures réellement faites. La direction remplit la semaine d'un enseignant **en cliquant sur une case vide** ; tout se modifie et se supprime après confirmation. 112 tests automatisés.
 
 #### 🎮 À côté : [mini-jeux en JavaScript](https://github.com/Jeanmartialessigan09/mini-jeux-js) · [▶ jouer en ligne](https://jeanmartialessigan09.github.io/mini-jeux-js/)
 Faits pour le plaisir, en JavaScript pur : une arène contre un robot qui calcule ses coups (algorithme minimax), Pierre-Papier-Ciseaux et un Morpion 6×6.
