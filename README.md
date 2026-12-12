@@ -59,6 +59,9 @@ Un petit CRM en Django : fiches clients avec code unique, statut (actif, prospec
 #### 🏫 [Horaria](https://github.com/Jeanmartialessigan09/horaria) : emplois du temps scolaires
 Chaque établissement saisit son emploi du temps, et l'inspection voit **tout de suite où se trouve un enseignant ou une classe**. Enseignants partagés entre plusieurs établissements (BTS), séances refusées en cas de conflit (même enseignant ailleurs, classe ou salle occupée), appel du jour et suivi des heures réellement faites. La direction remplit la semaine d'un enseignant **en cliquant sur une case vide** ; tout se modifie et se supprime après confirmation. 112 tests automatisés.
 
+#### 🍽️ [Tablo](https://github.com/Jeanmartialessigan09/tablo) : commande à table par QR code pour restaurants
+Le client scanne le QR code de sa table, choisit ses plats sur son téléphone et valide : la commande arrive **tout de suite sur l'écran de la cuisine**, qui sonne, avec le numéro de la table. Le serveur ne fait plus qu'apporter le bon plat à la bonne table. Paiement Mobile Money ou espèces, et **tableau de bord du patron sur son téléphone** (chiffre du jour, plats qui marchent, serveur le plus rapide). QR codes imprimables, restaurant de démonstration, 32 tests automatisés.
+
 #### 🎮 À côté : [mini-jeux en JavaScript](https://github.com/Jeanmartialessigan09/mini-jeux-js) · [▶ jouer en ligne](https://jeanmartialessigan09.github.io/mini-jeux-js/)
 Faits pour le plaisir, en JavaScript pur : une arène contre un robot qui calcule ses coups (algorithme minimax), Pierre-Papier-Ciseaux et un Morpion 6×6.
 
