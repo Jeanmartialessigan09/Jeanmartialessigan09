@@ -62,6 +62,12 @@ Chaque établissement saisit son emploi du temps, et l'inspection voit **tout de
 #### 🍽️ [Tablo](https://github.com/Jeanmartialessigan09/tablo) : commande à table par QR code pour restaurants
 Le client scanne le QR code de sa table, choisit ses plats sur son téléphone et valide : la commande arrive **tout de suite sur l'écran de la cuisine**, qui sonne, avec le numéro de la table. Le serveur ne fait plus qu'apporter le bon plat à la bonne table. Paiement Mobile Money ou espèces, et **tableau de bord du patron sur son téléphone** (chiffre du jour, plats qui marchent, serveur le plus rapide). QR codes imprimables, restaurant de démonstration, 32 tests automatisés.
 
+#### 🎓 [Kalan](https://github.com/Jeanmartialessigan09/kalan) : suivi des frais de scolarité
+Remplace le cahier des scolarités des écoles privées : **qui a payé, qui est en retard, combien il reste à encaisser**. Chaque paiement (espèces, Wave, Orange Money, MTN, Moov) donne un **reçu numéroté avec QR code** impossible à falsifier, et les parents en retard reçoivent un **rappel WhatsApp préparé en un clic**. Espace parent sans mot de passe, caisse du jour, tableau de bord du fondateur, import d'une liste d'élèves depuis Excel. École de démonstration (250 élèves), 30 tests automatisés.
+
+#### 🏠 [Loka](https://github.com/Jeanmartialessigan09/loka) : gestion des loyers
+Pour les propriétaires et les gérants : biens, logements et locataires, avec un **calendrier mois par mois** (payé, impayé, acompte, payé d'avance). Chaque loyer encaissé donne une **quittance avec la période payée et un QR code de vérification** ; relances WhatsApp, dépenses par bien et **tableau de bord du net du mois** (loyers encaissés moins dépenses). Propriétaire de démonstration (20 logements, deux ans de loyers), 22 tests automatisés.
+
 #### 🎮 À côté : [mini-jeux en JavaScript](https://github.com/Jeanmartialessigan09/mini-jeux-js) · [▶ jouer en ligne](https://jeanmartialessigan09.github.io/mini-jeux-js/)
 Faits pour le plaisir, en JavaScript pur : une arène contre un robot qui calcule ses coups (algorithme minimax), Pierre-Papier-Ciseaux et un Morpion 6×6.
 
